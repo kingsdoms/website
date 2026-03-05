@@ -1,0 +1,20 @@
+
+body { font-family: 'Poppins', sans-serif; }
+.hero { background:#87509c; color:white; padding:120px 0; }
+.btn-orange { background:#eb7d4b; color:white; border:none; }
+.btn-orange:hover { background:#d96c3c; }
+.section-title { font-weight:700; letter-spacing:2px; }
+.services { background:#17c2a4; color:white; padding:100px 0; }
+.team { background:#e7f1f8; padding:100px 0; }
+.portfolio { background:#ffdd99; padding:100px 0; }
+.testimonials { background:#d74680; color:white; padding:100px 0; }
+.contact { background:#3c5499; color:white; padding:100px 0; }
+.circle-img { width:150px; height:150px; border-radius:50%; background:#ccc; margin:0 auto 20px; }
+footer { background:#344b8e; color:white; padding:20px 0; }
+.nav-link { color:white !important; font-weight:500; }
+.col-md-3 img{
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 15px;
+  }
